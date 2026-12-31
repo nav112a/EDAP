@@ -1,0 +1,11 @@
+import numpy as np
+marks = np.array([85, 90, 75, 60, 95, 80])
+total = np.sum(marks)
+average = np.mean(marks)
+highest = np.max(marks)
+lowest = np.min(marks)
+print("Student Marks:", marks)
+print("Total Marks:", total)
+print("Average Marks:", average)
+print("Highest Mark:", highest)
+print("Lowest Mark:", lowest)
